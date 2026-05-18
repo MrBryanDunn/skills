@@ -1,0 +1,35 @@
+{
+  "name": "personal-skills",
+
+  "owner": {
+    "name": "Bryan Dunn",
+    "url": "https://github.com/MrBryanDunn"
+  },
+
+  "metadata": {
+    "description": "Bryan's personal Claude Code skills — cross-cutting tools that aren't bound to a specific venture. Voice reference, LinkedIn thought leadership, and job-search tooling.",
+    "version": "1.0.0"
+  },
+
+  "plugins": [
+    {
+      "name": "personal-content",
+      "description": "Personal content tooling — Bryan's authentic writing voice reference and LinkedIn thought leadership generation. Used as the voice source by other content skills across markovlabs and zonedlabs marketplaces.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./bryan-voice",
+        "./linkedin"
+      ]
+    },
+    {
+      "name": "personal-career",
+      "description": "Personal career tooling. Currently ATS application filler for job applications.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./job-app"
+      ]
+    }
+  ]
+}
