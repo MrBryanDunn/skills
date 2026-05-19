@@ -45,6 +45,18 @@ At the start of every session, sync all three vaults before doing anything else:
 
 Check status with `obsidian sync:status vault=<name>` if needed.
 
+## Brand messaging (consulting practice)
+
+**Source of truth: `~/git/markovlabs/consulting/marketing/brand-messaging.md`.** Read that file before drafting any post that touches Markov Labs consulting territory (AI-era product orgs, operating models, the four POV propositions). Respect:
+
+- **§7 anti-positioning** — don't drift into framings explicitly refused (Product Ops as a category, framework-shop install, McKinsey-style transformation). Posts that drift here read as off-brand.
+- **§8 banned-word list** — same enforcement as `voice/consulting-voice.md`. The list is enforced by `scripts/lint-marketing.sh` in the consulting repo and applies to LinkedIn drafts too.
+- **§10 [LOCKED] phrases** — use verbatim, never paraphrase. Examples: "The prototype is the spec; the doc is the artifact left behind", "Cells, not pipelines", "I'm my own first case study".
+- **§10 anti-lines** — explicit refusals. Never write the banned version even as a strawman ("AI transformation journey", "we install our methodology", etc.).
+- **§1 register rule** — firm-voice ("Markov Labs rewires…") is the firm default, but personal LinkedIn posts run in Bryan-voice. Looser register is OK here; the banned-word list and locked phrases still apply.
+
+Register caveat: this skill is Bryan-voice / personal thought leadership. Brand-messaging discipline applies, but Bryan-voice register has more latitude than firm-voice marketing surfaces. When in doubt: would Bryan write this in the charter? If no, rewrite (§8 reference test).
+
 ## Voice
 
 **Source of truth: `/Users/bryandunn/.claude/skills/bryan-voice/SKILL.md`.** Read that file FIRST before drafting anything. It is the authoritative voice reference, built from ~25 hand-typed Bryan samples (Nextiva work writing, Personal vault, Notion Principles tree). The bullet rules below are supplementary tactical guidance specific to LinkedIn — the bryan-voice guide covers the underlying voice signature.
