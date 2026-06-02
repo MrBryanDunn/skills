@@ -40,7 +40,7 @@ No remote yet — repo is local-only for now. Add a GitHub remote when ready (li
 ## Why these are separate from markovlabs / zonedlabs
 
 - **`bryan-voice`** — loaded by content skills in both ventures. Doesn't belong to either; it's the underlying voice source.
-- **`linkedin`** — Bryan's personal thought leadership (distinct from `linkedin-leadgen` which lives in `markovlabs-skills/consulting-content` and is for the consulting practice's lead-gen motion).
+- **`linkedin`** — Bryan's personal thought leadership (distinct from `ml-linkedin-leadgen` which lives in `markovlabs-skills/consulting-content` and is for the consulting practice's lead-gen motion).
 - **`job-app`** — personal career tooling, no venture context.
 
 ## Repository layout

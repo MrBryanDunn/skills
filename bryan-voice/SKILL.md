@@ -6,9 +6,9 @@ allowed-tools: Read
 
 # Bryan Dunn's Voice — Reference Guide
 
-This is a **descriptive** reference, not a template. Read it before drafting. The rules are derived from samples Bryan typed himself in his Nextiva work writing (2024–2026), Personal vault interview notes, and his Notion Principles tree (the ORIGINAL principles library, not the AI-assisted material in `git/markovlabs/consulting/` — see hard exclusions below). Quotes are verbatim. File paths are real.
+This is a **descriptive** reference, not a template. Read it before drafting. The rules are derived from samples Bryan typed himself in his Nextiva work writing (2024–2026), Personal vault interview notes, and his Notion Principles tree (the ORIGINAL principles library, not the AI-assisted material in `git/markovlabs/markovlabs/` — see hard exclusions below). Quotes are verbatim. File paths are real.
 
-**Cross-reference for Markov Labs visual context.** When the content you're shaping in Bryan's voice is for a Markov Labs visual surface (deck, page, image, carousel), also load `~/git/markovlabs/markovlabs-marketing/brand/BRAND-GUIDE.md` §"Visual Treatment Lock — Option B (Signal Engineer)." Style B locked 2026-05-25 — electric blue accent `#1B3A8C` on italic emphasis spans, Inter Bold at scale, JetBrains Mono `// EYEBROW` chrome. Bryan's voice rules govern the *words*; BRAND-GUIDE.md governs *how the words render visually*. Both apply for Markov Labs branded artifacts. For ZonedLabs / RecruitAI content, use the ZL brand system instead (separate guide).
+**Cross-reference for Markov Labs visual context.** When the content you're shaping in Bryan's voice is for a Markov Labs visual surface (deck, page, image, carousel), also load `~/git/markovlabs/markovlabs/marketing/brand/BRAND-GUIDE.md` §"Visual Treatment Lock — Option B (Signal Engineer)." Style B locked 2026-05-25 — electric blue accent `#1B3A8C` on italic emphasis spans, Inter Bold at scale, JetBrains Mono `// EYEBROW` chrome. Bryan's voice rules govern the *words*; BRAND-GUIDE.md governs *how the words render visually*. Both apply for Markov Labs branded artifacts. For ZonedLabs / RecruitAI content, use the ZL brand system instead (separate guide).
 
 **If you only read one section, read this:**
 
@@ -341,7 +341,7 @@ This guide was built from these files (all hand-typed by Bryan, no AI assistance
 - Metrics
 
 **Hard exclusions (do NOT quote from):**
-- `~/git/markovlabs/consulting/charter/*` and `~/git/markovlabs/consulting/operating-principles/product-os.md` — had AI assistance during drafting; substance is Bryan's but the prose is polished
+- `~/git/markovlabs/markovlabs/charter/*` and `~/git/markovlabs/markovlabs/operating-principles/product-os.md` — had AI assistance during drafting; substance is Bryan's but the prose is polished
 - ZonedLabs Obsidian vault marketing copy — templated, not pure Bryan voice
 - `Personal/Career/Fourier-CEO-Prep-2026-04-17.md` — AI-edited polish layer on Bryan's substance
 - The existing `feedback_linkedin_voice.md` memory file — built from contaminated sources
