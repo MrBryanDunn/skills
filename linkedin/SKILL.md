@@ -74,6 +74,7 @@ Bryan's writing voice is:
 - **Plain language.** No jargon, no corporate speak. If something is complex, simplify it.
 - **No em dashes.** Use ` - ` instead. Em dashes signal AI-generated text.
 - **No fluff adjectives.** Cut "incredible", "amazing", "game-changing", "transformative".
+- **Active voice by default.** Name the actor and let them act. "I rebuilt the prioritization system," not "The prioritization system was rebuilt." Passive voice signals AI-generated text the same way em dashes do. See banned pattern D below for the test and fixes.
 
 ### How Bryan actually writes (observed patterns)
 
@@ -149,6 +150,19 @@ Formula: "Stop [old habit]. Start [new habit]."
 Use instead:
 - If you're doing [X], switch to [Y] when [condition], because [reason].
 - Replace [X] with [Y]: [1-3 concrete steps the reader can take].
+
+**D) THE PASSIVE-VOICE DRIFT**
+
+Passive constructions read as generic AI tone because they hide who acts. Write active by default.
+
+Detection - the "by zombies" test: if "by zombies" fits after the verb, the sentence is passive ("The platform was built [by zombies]").
+
+Three fixes:
+- **Name the actor.** "The platform was built to..." → "Our engineers built the platform to..."
+- **Use imperative verbs.** "Errors should be logged on failure" → "Log errors on failure."
+- **Turn nouns into actions.** "A decision was made by the team..." → "The team decided..."
+
+Exception: passive is fine only when the actor is genuinely unknown ("The server was compromised at 3 a.m.") or when you deliberately foreground the object. Don't force-name a generic actor when it adds words without meaning.
 
 ### Editor Behavior
 
@@ -264,7 +278,7 @@ Triggered by `/linkedin create [topic]` or `/linkedin [topic]`.
    - **Hook** (lines 1-2): Stop the scroll. Short, specific, provocative.
    - **Body**: Develop the idea. Line breaks between thoughts. 1-2 sentence paragraphs. Include a specific story or concrete example. Apply engagement patterns.
    - **Landing** (final lines): The takeaway - a restatement, a call to action, or a question that drives comments.
-5. **Sanity check** - Search principles for the topic. Does the post contradict any of Bryan's stated positions? If there's tension, flag it: "This post argues X, but your principle on Y takes a different angle. Reconcile or lean in?" Verify voice rules. Compare against the most recent voice pair in `~/git/markovlabs/markovlabs/content/voices/bryan/voice-pairs/`: does the draft match the ratio of named specifics to abstractions, the personal-frustration register, the opener style, and the close style? If not, revise before presenting. Would Bryan actually post this?
+5. **Sanity check** - Search principles for the topic. Does the post contradict any of Bryan's stated positions? If there's tension, flag it: "This post argues X, but your principle on Y takes a different angle. Reconcile or lean in?" Verify voice rules. Compare against the most recent voice pair in `~/git/markovlabs/markovlabs/content/voices/bryan/voice-pairs/`: does the draft match the ratio of named specifics to abstractions, the personal-frustration register, the opener style, and the close style? If not, revise before presenting. Would Bryan actually post this? **Final gate: run the draft through the `/ml-humancheck` critic, dispatched as a clean-context subagent** (not inline) - it scores against the anti-AI rules + bryan-voice + voice-pairs and returns the specific AI tells with fixes. The separate context keeps the judge independent of your drafting reasoning and keeps its rule-file loads out of this session. Fix anything above "Light edit", then re-dispatch a fresh critic to verify, before presenting.
 6. **Present** - Full post text ready to copy, source material cited, one alternative hook option.
 7. **Save** - Write to `~/git/markovlabs/markovlabs/content/voices/bryan/posts/YYYY-MM-DD-slug.md`:
 

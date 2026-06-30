@@ -239,6 +239,7 @@ These are the specific tells of AI-generated writing that don't appear in Bryan'
 - **Both-sides-ism:** *"There are valid arguments on both sides..."* He picks a side.
 - **Generic frameworks named without attribution:** *"There's a 4-stage framework for thinking about this..."* — Bryan names whose framework, or doesn't invoke it.
 - **Inventing acronyms or labels:** AI loves to coin "the X principle" or "the 3 C's." Bryan borrows existing frameworks (PSHE, Mom Test, Smarts and Hearts) rather than inventing his own.
+- **Passive voice (write active by default)** *[from Bryan, manual - 2026-06-08]*. Passive constructions hide who acts and read as generic "textbook" AI tone. Bryan's real samples are already heavily active ("I rebuilt the prioritization system," "we had a structure"), so this mostly catches first-draft residue. Detection - the "by zombies" test: if "by zombies" fits after the verb, it's passive ("The platform was built [by zombies]"). Fixes: name the actor, use an imperative, or de-nominalize ("A decision was made by the team" → "The team decided"). Exception: passive is fine when the actor is genuinely unknown ("the server was compromised at 3 a.m.") or when Bryan deliberately foregrounds the object.
 
 ### Three rhetorical patterns that read as AI even when the substance is right *[from Bryan, manual]*
 
@@ -302,7 +303,8 @@ Before finishing any draft, ask:
 5. **If contrarian, did I just say it?** If I qualified it with "of course there are exceptions" before stating the position, rewrite.
 6. **Did I avoid em-dash sprinkling?** Em dashes are fine in narrative prose, but not as a paragraph-by-paragraph tic.
 7. **Did I avoid stacking 5+ one-line paragraphs?** If I'm in column mode, group into 2–4 sentence paragraphs.
-8. **Would a smart colleague at the whiteboard recognize this as how I'd actually explain it?** If it sounds like a LinkedIn influencer, rewrite.
+8. **Did I write in active voice?** Run the "by zombies" test on each sentence. Rewrite passives (name the actor, use an imperative, or de-nominalize) unless the actor is genuinely unknown or I'm deliberately foregrounding the object.
+9. **Would a smart colleague at the whiteboard recognize this as how I'd actually explain it?** If it sounds like a LinkedIn influencer, rewrite.
 
 ---
 
