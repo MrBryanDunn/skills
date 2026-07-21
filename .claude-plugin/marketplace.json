@@ -7,8 +7,8 @@
   },
 
   "metadata": {
-    "description": "Bryan's personal Claude Code skills — cross-cutting tools that aren't bound to a specific venture. Voice reference, LinkedIn thought leadership, and job-search tooling.",
-    "version": "1.0.0"
+    "description": "Bryan's personal Claude Code skills — cross-cutting tools that aren't bound to a specific venture. Voice reference, LinkedIn thought leadership, career, and consulting tooling.",
+    "version": "1.1.0"
   },
 
   "plugins": [
@@ -24,11 +24,12 @@
     },
     {
       "name": "personal-career",
-      "description": "Personal career tooling. Currently ATS application filler for job applications.",
+      "description": "Personal career and consulting tooling, including job applications and consulting runway planning.",
       "source": "./",
       "strict": false,
       "skills": [
-        "./job-app"
+        "./job-app",
+        "./check-consulting-runway"
       ]
     }
   ]

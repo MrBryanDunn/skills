@@ -1,0 +1,4 @@
+interface:
+  display_name: "Consulting Runway Check-In"
+  short_description: "Check consulting pace, runway, and deal cadence"
+  default_prompt: "Use $check-consulting-runway to give me a mobile-friendly status check."
