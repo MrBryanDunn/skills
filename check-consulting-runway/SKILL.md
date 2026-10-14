@@ -9,10 +9,11 @@ Use the live Google Sheet as the source of truth and return a compact, mobile-fr
 
 ## Workbook
 
-- Spreadsheet ID: `12EkqA1ikL5-o8-zCQC2idphVnBE55F23mFgE1_YF1DQ`
-- URL: `https://docs.google.com/spreadsheets/d/12EkqA1ikL5-o8-zCQC2idphVnBE55F23mFgE1_YF1DQ/edit`
+- Spreadsheet ID: `1-FpuKS00c4DKApzc3zBffKZQqm_5NurZLxO6g57idw0`
+- URL: `https://docs.google.com/spreadsheets/d/1-FpuKS00c4DKApzc3zBffKZQqm_5NurZLxO6g57idw0/edit`
 - Treat the separate Tiller workbook as read-only.
-- If the spreadsheet is unavailable, ask the user to connect or switch to the personal Google account that owns it. Do not substitute another workbook.
+- Owner: `mrbryandunn@gmail.com`. In Claude Code, use the `google-workspace` MCP with `user_google_email="mrbryandunn@gmail.com"`; other clients use their Google Sheets connector signed in to that account.
+- If the spreadsheet is unavailable, ask the user to connect the mrbryandunn@gmail.com Google account. Do not substitute another workbook (older MarkovLabs copies are obsolete).
 
 ## Standard Check-In
 
@@ -25,6 +26,8 @@ Use the live Google Sheet as the source of truth and return a compact, mobile-fr
    - `Inputs!A64:D89`
    - `Runway & Pacing!A26:N31`
    - `Runway & Pacing!A35:L52`
+   - `Runway Dashboard!A46:H52` (if the pipeline closes)
+   - `Pipeline!A5:L12` and `Pipeline!L18:M33` (deals and cash-runs-out dates)
 4. Trust live formulas. Recalculate independently only to diagnose an error.
 5. If model status is `FAIL`, lead with the failed checks and stop treating the outputs as reliable.
 
@@ -55,7 +58,7 @@ Avoid wide tables on mobile. Use one short bullet per scenario unless the user a
 
 Only write when the user explicitly supplies a change.
 
-- Total signed consulting revenue: update `Inputs!B81`.
+- New or changed deals: edit the `Pipeline` tab (rows 6–12). Set status to Signed when a deal signs; `Inputs!B81` (booked revenue) is a formula that sums Signed/Collected rows, so never type into it. Set status to Collected once the cash is in the bank and the cash snapshot is refreshed.
 - Next engagement start date: update `Inputs!B82`.
 - Monthly HELOC principal target: update `Inputs!B66`.
 - Reliable liquid cash snapshot: update `Inputs!B64` only when the user provides a new balance or explicitly authorizes a refresh from Tiller.
