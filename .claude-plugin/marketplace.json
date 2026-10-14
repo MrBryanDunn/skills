@@ -7,8 +7,8 @@
   },
 
   "metadata": {
-    "description": "Bryan's personal Claude Code skills — cross-cutting tools that aren't bound to a specific venture. Voice reference, LinkedIn thought leadership, career, and consulting tooling.",
-    "version": "1.1.0"
+    "description": "Bryan's personal Claude Code skills — voice, LinkedIn, career, consulting, and personal finance tooling.",
+    "version": "1.2.0"
   },
 
   "plugins": [
@@ -30,6 +30,15 @@
       "skills": [
         "./job-app",
         "./check-consulting-runway"
+      ]
+    },
+    {
+      "name": "personal-finance",
+      "description": "Personal finance tooling — reconcile Amazon purchases with Tiller and categorize them using TypeSafe Jev.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./amazon-categorize"
       ]
     }
   ]

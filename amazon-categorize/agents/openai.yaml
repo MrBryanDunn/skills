@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Purchase Categorizer"
+  short_description: "Categorize Amazon purchases in Tiller with Jev"
+  default_prompt: "Use $amazon-categorize to preview categories for my uncategorized Amazon transactions."

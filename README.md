@@ -4,7 +4,7 @@ Bryan's personal Claude Code and Codex skills — cross-cutting tools that aren'
 
 ## What's inside
 
-Two plugins, both installable independently:
+Three plugins, each installable independently:
 
 ### `personal-content` — Voice + LinkedIn thought leadership
 
@@ -19,6 +19,12 @@ Two plugins, both installable independently:
 |---|---|
 | `/job-app` | ATS form filler. Drafts free-text answers, never auto-submits, records every application locally. Supports Greenhouse / Lever / Ashby natively with generic fallback. |
 | `/check-consulting-runway` | Mobile-friendly consulting runway check-in. Reads the live income-replacement model, reports scenario pace and deadlines, and updates booked revenue or engagement timing when explicitly requested. |
+
+### `personal-finance` — Purchase reconciliation
+
+| Skill | What it does |
+|---|---|
+| `/amazon-categorize` | Matches Amazon purchase items to Tiller bank charges, uses TypeSafe Jev to choose the main spending category, previews and applies guarded updates, and supports undo. Keeps one transaction per charge. |
 
 ## Pattern
 
@@ -35,6 +41,7 @@ Same structure as `~/git/markovlabs/markovlabs-skills` and `~/git/zonedlabs/zone
 claude plugin marketplace add github.com/MrBryanDunn/skills
 claude plugin install personal-content@personal-skills
 claude plugin install personal-career@personal-skills
+claude plugin install personal-finance@personal-skills
 ```
 
 ## Why these are separate from markovlabs / zonedlabs
@@ -59,6 +66,12 @@ check-consulting-runway/
   agents/openai.yaml       # Codex UI metadata
 linkedin/
   SKILL.md
+amazon-categorize/
+  SKILL.md
+  agents/openai.yaml
+  scripts/                 # Python CLI, browser capture, Jev, Sheets, SQLite
+  references/              # setup, receipt schema, apply/recovery workflow
+  tests/                   # synthetic workflow and API contract tests
 README.md                  # this file
 ```
 
